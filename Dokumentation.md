@@ -8,8 +8,8 @@ http://www.stadt-koeln.de/leben-in-koeln/verkehr/parken/
 ###Kommunikationsmodell
 
 <b>Zielgruppe </b>
-<br><br>
-Die Zielgruppe sind die Studenten, Professoren, Wissenschaftlichen Mitarbeitern und die Besucher der TH - Gummersbach die freie Parkplätze suchen. Hierbei soll es den Autofahren möglich sein schneller einen freien Parkplatz zu suchen/bekommen.  <br>
+<br>
+Die Zielgruppe sind die Studenten, Professoren, Wissenschaftlichen Mitarbeitern und die Besucher der TH - Gummersbach die freie Parkplätze suchen. Hierbei soll es den Autofahren möglich sein schneller einen freien Parkplatz zu suchen/bekommen.  <br><br>
 
 <b>Kommunikationsparadigmen</b>
 <br><br>
@@ -19,7 +19,7 @@ Asynchron: Datenübertragung finden man bei push notifications, die erscheinen, 
 auf einem beobachteten Parkplatz wieder ein Platz frei wird.
 <br><br>
 <b> Ressourcen: </b>
-<br>
+<br><br>
 GET: <br> 
 PUT: <br>
 POST: <br>
@@ -28,7 +28,7 @@ DELETE: Löschen <br>
 Es werden folge Ressourcen für das Parkplatzsystem benötigt: <br>
 
 <table>
-<tr><td><b>Ressourcen</td><td>HTTP-Methoden</b></td></tr>
+<tr><td><b>Ressourcen</b></td><td><b>HTTP-Methoden</b></td></tr>
 <tr><td>GPS Standort der Parkplätze</td><td>GET,POST</td></tr>
 <tr><td>Parkplätze</td><td>GET,POST</td></tr>
 <tr><td>Parkpreise</td><td>GET,PUT,POST</td></tr>
