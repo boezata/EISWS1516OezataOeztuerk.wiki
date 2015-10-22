@@ -2,9 +2,8 @@
 
 ###Marktrecherche
 
-<br> http://www.stadt-koeln.de/leben-in-koeln/verkehr/parken/ <br>
+<br> http://www.stadt-koeln.de/leben-in-koeln/verkehr/parken/
 <br> http://www.koeln.de/apps/parken/ <br>
-
 
 ###Kommunikationsmodell
 
@@ -21,12 +20,11 @@ auf einem beobachteten Parkplatz wieder ein Platz frei wird.
 <br><br>
 <b> Ressourcen: </b>
 <br>
-GET: 
-PUT:
-POST:
-DELETE:
-
-<br><br>
+GET: <br> 
+PUT: <br>
+POST: <br>
+DELETE: Löschen <br>
+<br>
 Es werden folge Ressourcen für das Parkplatzsystem benötigt: <br>
 
 <table>
