@@ -48,12 +48,12 @@ Es werden folge Ressourcen für das Parkplatzsystem benötigt: <br>
 Der User kann sich hier entscheiden, in welchem Umfang er einen Parkplatz suchen möchte.
 Beim Starten der Applikation wird auf der Startseite Standtorte in seiner Nähe angezeigt. Durch das Suchfeld kann der User aber auch nach Parkplätzen an anderen Orten suchen. Die Suchfunktion könnte man einfach mit in das von google gegebene Suchfeld eingeben. 
 <br><br>
+
 <b>Kommunikationsmodell</b> <br>
 
 Unser Kommunikationsmodell zeigt die synchrone und asynchrone Kommunikation zwischen dem Parkplatz suchendem (Anwender) und unserem Parkplatz System. <br>
-![](Abbildung.pdf)
 
-Abbildung: Kommunikationsmodell
+<text-color:blue>Abbildung: Kommunikationsmodell</text>
 <br>
 Unser Parkplatz System Modell sollte einem Parkplatz Sucher (Autofahrer) ermöglichen in seiner nähren Umgebung freie Parkplätze zu finden. Die freien Parkplätze kann der Autofahrer nach unserem Topic Filter umso noch genauere Auswahl der Parkplätze zu bekommen. <br>
 Belegte Parkplätze sollte der Autofahrer abonnieren können und bei frei werden eine Rückmeldung bekommen. Das anzeigen, filtern und abonnieren der Parkplätze sollte mit synchroner Kommunikation funktionieren und mit der Asynchronen Kommunikation die update Funktion, die den Autofahrer über neu frei gewordene Parkplätze informiert. <br>
