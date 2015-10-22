@@ -12,7 +12,7 @@ http://www.stadt-koeln.de/leben-in-koeln/verkehr/parken/
 Die Zielgruppe sind die Studenten, Professoren, Wissenschaftlichen Mitarbeitern und die Besucher der TH - Gummersbach die freie Parkplätze suchen. Hierbei soll es den Autofahren möglich sein schneller einen freien Parkplatz zu suchen/bekommen.  <br><br>
 
 <b>Kommunikationsparadigmen</b>
-<br><br>
+<br>
 Die Application beruht auf synchronen und asynchronen Datenübertragungsvorängen.<br>
 <u>Synchron:</u> die übertragen der Route, die zum nächsten freien Parkplatz führt. <br>
 <u>Asynchron:</u> Datenübertragung finden man bei push notifications, die erscheinen, sobald 
