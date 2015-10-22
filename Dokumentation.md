@@ -52,11 +52,11 @@ Beim Starten der Applikation wird auf der Startseite Standtorte in seiner Nähe 
 
 <b>Kommunikationsmodell</b> <br>
 
-Unser Kommunikationsmodell zeigt die synchrone und asynchrone Kommunikation zwischen dem Parkplatz suchendem (Anwender) und unserem Parkplatz System. <br>
+Unser Kommunikationsmodell zeigt die synchrone und asynchrone Kommunikation zwischen dem Parkplatz suchendem (Anwender) und unserem Parkplatz System. <br><br>
 
-![](Abbildung.pdf)
+/Users/Selin/Desktop/EISWS1516OezataOeztuerk/MS2/Abbildung1.pdf
 Abbildung: Kommunikationsmodell
-<br>
+<br><br>
 Unser Parkplatz System Modell sollte einem Parkplatz Sucher (Autofahrer) ermöglichen in seiner nähren Umgebung freie Parkplätze zu finden. Die freien Parkplätze kann der Autofahrer nach unserem Topic Filter umso noch genauere Auswahl der Parkplätze zu bekommen. <br>
 Belegte Parkplätze sollte der Autofahrer abonnieren können und bei frei werden eine Rückmeldung bekommen. Das anzeigen, filtern und abonnieren der Parkplätze sollte mit synchroner Kommunikation funktionieren und mit der Asynchronen Kommunikation die update Funktion, die den Autofahrer über neu frei gewordene Parkplätze informiert. <br>
 Bei Aufrufen des Apps bekommt der Anwender direkt eine Übersicht über alle Parkplätze die sich in seiner nähren Umgebung befinden. Die Entfernung zu den Parkplätzen ist auf zwei Kilometer Luftlinie eingestellt. Im App hat der Anwender auch die Möglichkeit unter der Suchfunktion eine Adresse einzugeben und bekommt die in der Nähe der eingegebenen Adresse befindenden Parkplätze angezeigt. Durch das Starten des App´s oder durch starten einer Suche wird direkt die Parkplätze die sich in der Nähe befinden abonniert. 
