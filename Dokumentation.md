@@ -13,9 +13,9 @@ Die Zielgruppe sind die Studenten, Professoren, Wissenschaftlichen Mitarbeitern 
 
 <b>Kommunikationsparadigmen</b>
 <br><br>
-Die Application beruht auf synchronen und asynchronen Datenübertragungsvorängen.
-Synchron: die übertragen der Route, die zum nächsten freien Parkplatz führt. 
-Asynchron: Datenübertragung finden man bei push notifications, die erscheinen, sobald 
+Die Application beruht auf synchronen und asynchronen Datenübertragungsvorängen.<br>
+<u>Synchron:</u> die übertragen der Route, die zum nächsten freien Parkplatz führt. <br>
+<u>Asynchron:</u> Datenübertragung finden man bei push notifications, die erscheinen, sobald 
 auf einem beobachteten Parkplatz wieder ein Platz frei wird.
 <br><br>
 <b> Ressourcen: </b>
