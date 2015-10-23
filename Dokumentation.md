@@ -2,6 +2,8 @@
 
 ###Marktrecherche
 
+Heutzutage gibt es sehr viele verschiedene Parkleitsysteme als APP für Smartphone. Doch was bringt ein freier Parkplatz, wenn dann die Parklücke nicht groß genug ist? Dies könnte man mit der Verwendung von Sensoren, die das Erdmagnetfeld messen Lösen, so dass der Autofahrer zuverlässig zu einer Parklücke gelost werden, die nicht nur frei ist, sondern auch die passende Größe für das eigene Auto hat. Doch da es sehr komplex ist, haben wir uns entschieden diesen Teil wegzulassen. 
+<br><br>
 http://www.stadt-koeln.de/leben-in-koeln/verkehr/parken/
 <br> http://www.koeln.de/apps/parken/ <br>
 
